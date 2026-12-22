@@ -2,17 +2,17 @@
   "redirects": [
     {
       "source": "/zi",
-      "destination": "https://zi.fuluoyide.top/",
+      "destination": "https://zi.ziatopos.com/",
       "permanent": true
     },
     {
       "source": "/zi/",
-      "destination": "https://zi.fuluoyide.top/",
+      "destination": "https://zi.ziatopos.com/",
       "permanent": true
     },
     {
       "source": "/zi/:path*",
-      "destination": "https://zi.fuluoyide.top/:path*",
+      "destination": "https://zi.ziatopos.com/:path*",
       "permanent": true
     }
   ],

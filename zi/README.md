@@ -10,4 +10,4 @@ ZiSpace is in local development. ZIsland and Zilan product visuals are labeled a
 
 Preview locally with `python3 -m http.server 8080` from this directory.
 
-The public deployment target is `zi.fuluoyide.top`. Source files for app installation and internal review are intentionally excluded.
+The public deployment target is `zi.ziatopos.com`. Source files for app installation and internal review are intentionally excluded.

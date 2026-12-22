@@ -5,7 +5,7 @@ const ziProducts = [
   { no: '04', type: 'VOICE INPUT', name: 'ZiVoice', description: '让声音，成为文字。', status: 'P0 自用测试版', image: 'voice', url: 'zivoice-zh.html' },
 ];
 
-const ziOrigin = 'https://zi.fuluoyide.top/';
+const ziOrigin = 'https://zi.ziatopos.com/';
 window.ZI_SECTION_HTML = `
   <div class="zi-rows" data-annotation-id="zi-product-index">
     <a class="zi-row zi-brand-row" href="${ziOrigin}zh.html" target="_blank" rel="noopener noreferrer" data-annotation-id="zi-brand-entry">
