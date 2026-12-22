@@ -1,6 +1,7 @@
 'use strict';
 const { createHmac, timingSafeEqual, pbkdf2, createDecipheriv, randomBytes } = require('node:crypto');
 const { promisify } = require('node:util');
+const { prepareFitnessPage } = require('../lib/fitness-page.cjs');
 const content = require('../private/fitness.enc.json');
 const derive = promisify(pbkdf2);
 const PATH = '/private/training';
@@ -70,5 +71,5 @@ module.exports = async (req, res) => {
   }
   if (!['GET', 'HEAD'].includes(req.method)) { res.setHeader('Allow', 'GET, HEAD, POST'); return send(405, 'Method not allowed'); }
   if (!validSession(cookies[cookieName], config)) return send(200, login());
-  try { return send(200, decrypt(config)); } catch { return send(503, '<!doctype html><meta name="robots" content="noindex"><p>私人空间暂时不可用，请稍后再试。</p>'); }
+  try { return send(200, prepareFitnessPage(decrypt(config))); } catch { return send(503, '<!doctype html><meta name="robots" content="noindex"><p>私人空间暂时不可用，请稍后再试。</p>'); }
 };
